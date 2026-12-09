@@ -14,6 +14,10 @@ I have included the .ino file for the code in the firmware folder. [Here](Firmwa
 To supplement the routing file and help make this project more accessible for people to make, I designed a schematic for the electronics. I am not going to make it into a PCB, but if others want to, they can. I have put the design files in [This folder](SCH/).
 
 This is the design I made for the box in Fusion360. You can find my source files and exported .stl files in the CAD folder [Here](CAD/).
+Here is a photo of the final assembly in CAD:
+
+![Photo of the assembled design](Photos/FullPopper.png)
+
 The design features 3 parts:
 - There is the bottom part, that houses the electronics, including the servo mounts, buttons/inputs, the power system, and the arduino. There is also text on top of the switches and button so that users will understand what they do.
 
