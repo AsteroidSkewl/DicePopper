@@ -7,7 +7,7 @@ Servo Servo4;
 
 const int single = 6;
 const int thirty = 7;
-const unsigned long eventInterval = 1000;
+const unsigned long eventInterval = 30000;
 unsigned long previousTime = 0;
 
 void setup() {
