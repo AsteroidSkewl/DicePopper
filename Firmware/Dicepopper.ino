@@ -30,27 +30,40 @@ void loop() {
   unsigned long currentTime = millis();
   if (digitalRead(single) == LOW) {
     Servo1.write(0);
+    delay(100);
     Servo2.write(180);
+    delay(100);
     Servo3.write(0);
+    delay(100);
     Servo4.write(180);
-    delay(2000);
-    Servo1.write(180);
-    Servo2.write(0);
-    Servo3.write(180);
-    Servo4.write(0);
+    delay(1000);
+    Servo1.write(90);
+    delay(100);
+    Servo2.write(90);
+    delay(100);
+    Servo3.write(90);
+    delay(100);
+    Servo4.write(90);
     delay(2000);
   }
   if (digitalRead(thirty) == LOW) {
     if(currentTime - previousTime >= eventInterval){
       Servo1.write(0);
+      delay(100);
       Servo2.write(180);
+      delay(100);
       Servo3.write(0);
+      delay(100);
       Servo4.write(180);
       delay(1000);
       Servo1.write(90);
+      delay(100);
       Servo2.write(90);
+      delay(100);
       Servo3.write(90);
+      delay(100);
       Servo4.write(90);
+      delay(100);
       previousTime = currentTime;
     }
   }
