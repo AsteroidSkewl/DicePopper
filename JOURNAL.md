@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 1 | 22.5h | 9 |
+| Week 5 | Tier 1 | 23h | 9 |
 
 ## Contents
 
@@ -236,7 +236,7 @@ My next steps are now doing the code properly, and hopefully getting it to work 
 
 ### 2026-12-10: In this session, I finally got the code to work! I had an error in how I was detecting for one of the switches and it was staying at LOW, keeping the servos constantly moving. I fixed this and now it
 
-**1h**
+**1.5h**
 
 In this session, I finally got the code to work! I had an error in how I was detecting for one of the switches and it was staying at LOW, keeping the servos constantly moving. I fixed this and now it works very well!!
 
@@ -245,3 +245,9 @@ In this session, I finally got the code to work! I had an error in how I was det
 ![WhatsApp Image 2026-12-11 at 1.29.40 PM](https://halflife.hackclub-assets.com/sessions/6mG7f89ZDOsngQ8qn0yp6oxaSBtp0k8c/b74c485d08bd75c1e791fb6173f64a8ce374e4df484ee8e576889e34a274f0f5.jpg)
 
 ![WhatsApp Image 2026-12-11 at 1.29.41 PM](https://halflife.hackclub-assets.com/sessions/6mG7f89ZDOsngQ8qn0yp6oxaSBtp0k8c/a984f369780339cca41f199eeb5eceac5d280f123b1893ce8a885fa9f78a2686.jpg)
+
+I got super glue in the TP4056 module when I was glueing it down so I had to painfully remove it with pliers and snips, whilst it was shredding itself into pieces of metal and glue. Then, I soldered the new one on.
+
+![WhatsApp Image 2026-12-11 at 1.20.30 PM 1](https://halflife.hackclub-assets.com/sessions/6mG7f89ZDOsngQ8qn0yp6oxaSBtp0k8c/cf6aa8b13dcb4ed0bdb0c83c568d4e4d8e9f45b03e2301aa70c6e1f2a2ed0daf.jpg)
+
+![WhatsApp Image 2026-12-11 at 1.20.30 PM](https://halflife.hackclub-assets.com/sessions/6mG7f89ZDOsngQ8qn0yp6oxaSBtp0k8c/8d363ec4785625b1c1bbe50fd2e2dd52f12a3414326e8f934d81ef64442b858a.jpg)
