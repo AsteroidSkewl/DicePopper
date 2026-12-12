@@ -238,7 +238,7 @@ My next steps are now doing the code properly, and hopefully getting it to work 
 
 **1h**
 
-In this session, I finally got the code to work! I had an error in how I was detecting for one of the switches and it was staying at LOW, keeping the servos constantly moving. I fixed this and now it works very well!!
+In this session, I finally got the code to work! I had an error in how I was detecting for one of the switches and it was staying at LOW, keeping the servos constantly moving. I fixed this and now it works very well!! (I also had some other random errors going around.)
 
 ![WhatsApp Image 2026-12-11 at 1.20.54 PM](https://halflife.hackclub-assets.com/sessions/6mG7f89ZDOsngQ8qn0yp6oxaSBtp0k8c/9806b50d3e42b4c9f377c245c427e216ec2859b6b3cbacac106efa1c09552bd5.jpg)
 
