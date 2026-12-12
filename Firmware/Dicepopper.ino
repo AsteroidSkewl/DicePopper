@@ -30,41 +30,78 @@ void loop() {
   unsigned long currentTime = millis();
   if (digitalRead(single) == LOW) {
     Servo1.write(0);
-    delay(100);
+    delay(25);
     Servo2.write(180);
-    delay(100);
+    delay(25);
     Servo3.write(0);
-    delay(100);
+    delay(25);
     Servo4.write(180);
-    delay(1000);
+    delay(25);
+    delay(250);
+
+    Servo1.write(25);
+    delay(25);
+    Servo2.write(155);
+    delay(25);
+    Servo3.write(25);
+    delay(25);
+    Servo4.write(155);
+    delay(150);
+
+    Servo1.write(0);
+    delay(25);
+    Servo2.write(180);
+    delay(25);
+    Servo3.write(0);
+    delay(25);
+    Servo4.write(180);
+    delay(150);
+
     Servo1.write(90);
-    delay(100);
     Servo2.write(90);
-    delay(100);
     Servo3.write(90);
-    delay(100);
     Servo4.write(90);
-    delay(2000);
+    delay(500);
   }
   if (digitalRead(thirty) == LOW) {
     if(currentTime - previousTime >= eventInterval){
       Servo1.write(0);
-      delay(100);
-      Servo2.write(180);
-      delay(100);
-      Servo3.write(0);
-      delay(100);
-      Servo4.write(180);
-      delay(1000);
-      Servo1.write(90);
-      delay(100);
-      Servo2.write(90);
-      delay(100);
-      Servo3.write(90);
-      delay(100);
-      Servo4.write(90);
-      delay(100);
+    delay(25);
+    Servo2.write(180);
+    delay(25);
+    Servo3.write(0);
+    delay(25);
+    Servo4.write(180);
+    delay(25);
+    delay(250);
+
+    Servo1.write(25);
+    delay(25);
+    Servo2.write(155);
+    delay(25);
+    Servo3.write(25);
+    delay(25);
+    Servo4.write(155);
+    delay(150);
+
+    Servo1.write(0);
+    delay(25);
+    Servo2.write(180);
+    delay(25);
+    Servo3.write(0);
+    delay(25);
+    Servo4.write(180);
+    delay(150);
+
+    Servo1.write(90);
+    Servo2.write(90);
+    Servo3.write(90);
+    Servo4.write(90);
+    delay(500);
       previousTime = currentTime;
     }
+  }
+}
+
   }
 }
