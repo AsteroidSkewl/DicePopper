@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 1 | 23h | 9 |
+| Week 5 | Tier 1 | 22.5h | 9 |
 
 ## Contents
 
@@ -236,7 +236,7 @@ My next steps are now doing the code properly, and hopefully getting it to work 
 
 ### 2026-12-10: In this session, I finally got the code to work! I had an error in how I was detecting for one of the switches and it was staying at LOW, keeping the servos constantly moving. I fixed this and now it
 
-**1.5h**
+**1h**
 
 In this session, I finally got the code to work! I had an error in how I was detecting for one of the switches and it was staying at LOW, keeping the servos constantly moving. I fixed this and now it works very well!!
 
