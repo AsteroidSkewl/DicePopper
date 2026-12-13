@@ -297,4 +297,10 @@ I put a die in the popper and it didn't work. The die was moving around with the
 
 ![WhatsApp Image 2026-12-13 at 8.42.29 AM](https://halflife.hackclub-assets.com/sessions/6mG7f89ZDOsngQ8qn0yp6oxaSBtp0k8c/8d725051188b0231cc72c8160a8099d912e58fc922a121ab4e7f4f69e5508e7f.jpg)
 
+I also redesigned the popper plate so that it had a little platform for the die to roll off of. This sort of worked because the die moved off it but it didn't make the die change face a lot or roll properly so I wouldn't count it as a fair roll. I also tested out mini dice but those didn't work well either.
+
+![WIN_20261213_17_53_44_Pro](https://halflife.hackclub-assets.com/sessions/6mG7f89ZDOsngQ8qn0yp6oxaSBtp0k8c/0d93a973fd8cb9a0688b4b0d89b84e99b58ae644e66908b10662c25775a10a18.jpg)
+
+![WIN_20261213_17_53_47_Pro](https://halflife.hackclub-assets.com/sessions/6mG7f89ZDOsngQ8qn0yp6oxaSBtp0k8c/ad52e7d6bf3d20c181f7c47d16e48b6e75568323042bd7c2bfc2317ce756c1bc.jpg)
+
 I tried many things, but I could still not get the die to change face. Now, I have to decide whether I am going to keep re-writing code and trying to find a solution, or if I must call this project a failure. I really want it work, because I would actually use this in real life, but it might just not work. :|
